@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richard Perras | Computer and Software Services</title>
+<meta name="description" content="Richard Perras, independent computer and software services in Canada. Web and mobile applications, automation, self-hosted systems and integrations.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial' font-size='30' fill='%23ffffff' text-anchor='middle'%3ERP%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --ink: #0f172a;
+    --body: #334155;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --accent: #1d4ed8;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--body);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 28px; }
+  header { border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; gap: 16px; flex-wrap: wrap; }
+  .brand { font-weight: 650; color: var(--ink); letter-spacing: -0.01em; font-size: 19px; text-decoration: none; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+  .hero { padding: 78px 0 54px; }
+  .kicker { text-transform: uppercase; letter-spacing: 0.13em; font-size: 12px; color: var(--accent); font-weight: 650; margin: 0 0 18px; }
+  h1 { color: var(--ink); font-size: clamp(30px, 4.6vw, 44px); line-height: 1.14; letter-spacing: -0.025em; margin: 0 0 20px; font-weight: 680; }
+  .lead { font-size: 19px; color: var(--body); margin: 0; max-width: 62ch; }
+  section { padding: 46px 0; border-top: 1px solid var(--line); }
+  h2 { color: var(--ink); font-size: 22px; letter-spacing: -0.015em; margin: 0 0 22px; font-weight: 650; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: #fff; }
+  .card h3 { margin: 0 0 8px; font-size: 16px; color: var(--ink); font-weight: 620; }
+  .card p { margin: 0; font-size: 15px; color: var(--muted); }
+  dl.facts { display: grid; grid-template-columns: 150px 1fr; gap: 12px 18px; margin: 0; font-size: 16px; }
+  dl.facts dt { color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; padding-top: 3px; }
+  dl.facts dd { margin: 0; color: var(--ink); }
+  a.mail { color: var(--accent); text-decoration: none; }
+  a.mail:hover { text-decoration: underline; }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 44px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  @media (max-width: 560px) { dl.facts { grid-template-columns: 1fr; gap: 4px 0; } dl.facts dd { margin-bottom: 12px; } nav a { margin-left: 0; margin-right: 18px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">Richard Perras</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="kicker">Computers, Software, Integration</p>
+    <h1>Independent computer and software services, based in Canada.</h1>
+    <p class="lead">I build and maintain web and mobile applications, automation, and self-hosted systems for small organisations and independent professionals. Work is done directly with me, from the first specification to the running service.</p>
+  </div>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Web and mobile applications</h3>
+        <p>Progressive web apps, dashboards, internal tools and Android applications, built to run on modest hardware.</p>
+      </div>
+      <div class="card">
+        <h3>Automation and integration</h3>
+        <p>Scripted workflows, scheduled jobs, API integration and reporting, including Google Workspace and payment or wallet integrations.</p>
+      </div>
+      <div class="card">
+        <h3>Self-hosted systems</h3>
+        <p>Linux and macOS servers, virtualisation, backups, monitoring and network setup kept on infrastructure you own.</p>
+      </div>
+      <div class="card">
+        <h3>Technical support</h3>
+        <p>Troubleshooting, migration, hardening and documentation of existing systems and small fleets of machines.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Richard Perras is an independent IT and software practitioner registered in Quebec, Canada. Work covers application development, systems administration and automation for individual clients and small businesses. Projects are handled end to end: requirements, implementation, deployment and follow-up support.</p>
+    <dl class="facts" style="margin-top:24px">
+      <dt>Business</dt><dd>Richard Perras</dd>
+      <dt>Activity</dt><dd>Computers, software and IT services</dd>
+      <dt>Based in</dt><dd>Quebec, Canada</dd>
+      <dt>Languages</dt><dd>French, English</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl class="facts">
+      <dt>Email</dt><dd><a class="mail" href="mailto:info@richardperras.ca">info@richardperras.ca</a></dd>
+      <dt>Phone</dt><dd><a class="mail" href="tel:+18735521769">+1 873 552 1769</a></dd>
+      <dt>Response</dt><dd>Within one business day</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Richard Perras. All rights reserved.</span>
+    <span>Quebec, Canada</span>
+  </div>
+</footer>
+</body>
+</html>
